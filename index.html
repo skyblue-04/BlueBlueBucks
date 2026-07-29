@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BlueBlueBucks | Financial Freedom for Immigrant Families</title>
+    
+    <style>
+        :root {
+            /* Trustworthy blue color palette */
+            --blue-50: #eff6ff;
+            --blue-100: #dbeafe;
+            --blue-600: #2563eb;
+            --blue-700: #1d4ed8;
+            --blue-900: #1e3a8a;
+            
+            --text-main: #0f172a;
+            --text-muted: #475569;
+            --bg-white: #ffffff;
+            --bg-light: #f8fafc;
+            
+            --radius: 12px;
+            --shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            color: var(--text-main);
+            background-color: var(--bg-white);
+            line-height: 1.6;
+            font-size: 18px;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        section {
+            padding: 80px 0;
+        }
+
+        .section-alt {
+            background-color: var(--bg-light);
+        }
+
+        h1, h2, h3 {
+            line-height: 1.2;
+            color: var(--blue-900);
+            margin-bottom: 20px;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            font-weight: 800;
+            letter-spacing: -0.02em;
+        }
+
+        h2 {
+            font-size: 2rem;
+            font-weight: 700;
+        }
+
+        p {
+            margin-bottom: 24px;
+            color: var(--text-muted);
+        }
+
+        .hero {
+            text-align: center;
+            padding-top: 100px;
+            padding-bottom: 80px;
+        }
+
+        .hero p {
+            font-size: 1.25rem;
+            max-width: 700px;
+            margin: 0 auto 32px auto;
+        }
+
+        .image-placeholder {
+            width: 100%;
+            height: auto;
+            border-radius: var(--radius);
+            box-shadow: var(--shadow);
+            margin-top: 32px;
+        }
+
+        .step-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 32px;
+            margin-top: 40px;
+        }
+
+        @media (min-width: 768px) {
+            .step-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+            h1 { font-size: 3.5rem; }
+            h2 { font-size: 2.5rem; }
+        }
+
+        .step-card {
+            background: var(--bg-white);
+            padding: 32px;
+            border-radius: var(--radius);
+            box-shadow: var(--shadow);
+            border-top: 6px solid var(--blue-600);
+        }
+
+        .price-box {
+            background-color: var(--blue-50);
+            border: 2px solid var(--blue-100);
+            border-radius: var(--radius);
+            padding: 40px;
+            text-align: center;
+            margin-top: 60px;
+        }
+
+        .price-text {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--blue-700);
+            margin-bottom: 16px;
+        }
+
+        .guarantee {
+            font-weight: 600;
+            color: var(--text-main);
+        }
+
+        .objection {
+            margin-bottom: 40px;
+        }
+        
+        .objection h3 {
+            font-size: 1.25rem;
+            margin-bottom: 8px;
+            color: var(--blue-700);
+        }
+
+        .cta-section {
+            text-align: center;
+            background-color: var(--blue-900);
+            color: white;
+        }
+
+        .cta-section h2, .cta-section p {
+            color: white;
+        }
+
+        .cta-section p {
+            opacity: 0.9;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: var(--blue-600);
+            color: white;
+            font-weight: 700;
+            font-size: 1.25rem;
+            padding: 18px 40px;
+            border-radius: 50px;
+            text-decoration: none;
+            border: none;
+            cursor: pointer;
+            transition: background-color 0.2s, transform 0.1s;
+        }
+
+        .btn:hover {
+            background-color: var(--blue-700);
+        }
+
+        .btn:active {
+            transform: scale(0.98);
+        }
+
+        .status-message {
+            margin-top: 16px;
+            font-size: 0.9rem;
+            min-height: 24px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- 1. HERO SECTION -->
+    <section class="hero">
+        <div class="container">
+            <h1>BlueBlueBucks helps immigrant families reach financial freedom.</h1>
+            <p>You get weekly one-on-one classes, easy investing guides, and your first budget built completely for you.</p>
+            
+            <a href="#signup" class="btn" style="margin-bottom: 24px;">Sign Up</a>
+            
+            <!-- Using a generic placeholder showing the desired outcome -->
+            <img src="https://placehold.co/1000x500/eff6ff/1d4ed8?text=Building+Generational+Wealth" alt="Family financial success" class="image-placeholder">
+        </div>
+    </section>
+
+    <!-- 2. THE PROBLEM SECTION -->
+    <section class="section-alt">
+        <div class="container">
+            <h2>"I work hard and make good money, but I still feel behind because I don't understand how the system works here."</h2>
+            <p>Trying to figure it out on your own is costing you thousands of dollars in hidden fees, bad debt, and missed investment growth every single year.</p>
+        </div>
+    </section>
+
+    <!-- 3. HOW IT WORKS & PRICE SECTION -->
+    <section>
+        <div class="container">
+            <h2>How we fix it, together.</h2>
+            
+            <div class="step-grid">
+                <div class="step-card">
+                    <h3>1. Done-For-You Budget</h3>
+                    <p>I will personally build your budget spreadsheet and type in your first month of receipts for you. You do not have to do the math.</p>
+                </div>
+                <div class="step-card">
+                    <h3>2. Weekly Mentoring</h3>
+                    <p>We meet one-on-one every week to organize your specific bills, clear your debts, and plan your savings.</p>
+                </div>
+                <div class="step-card">
+                    <h3>3. Easy Investing</h3>
+                    <p>You get clear, simple guides that explain exactly how to start investing and building lasting wealth in America.</p>
+                </div>
+            </div>
+
+            <div class="price-box">
+                <p class="price-text">The Price: Exactly 0.5% of your family's annual income.</p>
+                <p class="guarantee">Our simple promise: If your family does not save an extra $1,000 in your first 150 days of working with us, we will return every single penny you paid us.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. PROOF SECTION -->
+    <section class="section-alt">
+        <div class="container">
+            <h2>Built for families like yours.</h2>
+            <p>Based on over 50 hours of interviews and real conversations with first-generation families working hard to build their lives and futures in America.</p>
+        </div>
+    </section>
+
+    <!-- 5. OBJECTIONS SECTION -->
+    <section>
+        <div class="container">
+            <h2>You might be wondering...</h2>
+            
+            <div class="objection">
+                <h3>Is 0.5% of my income a lot to pay?</h3>
+                <p>It is an investment that pays for itself. That is why I guarantee you will save at least $1,000 extra in the first 150 days, or you get a full refund. You have nothing to lose.</p>
+            </div>
+
+            <div class="objection">
+                <h3>Will this actually work for my specific situation?</h3>
+                <p>Yes. Because we meet one-on-one, your plan is built for your exact income, family size, and goals. There is no generic advice here.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. CTA / SIGN UP SECTION -->
+    <section id="signup" class="cta-section">
+        <div class="container">
+            <h2>Ready to stop stressing about money?</h2>
+            <p>Let's build a plan for your family's future.</p>
+            
+            <a href="https://forms.gle/YOUR_FORM_LINK_HERE" target="_blank" rel="noopener noreferrer" class="btn">Get in touch</a>
+            <p class="status-message">You will answer 3 quick questions, and I will reply within 24 hours.</p>
+        </div>
+    </section>
+</body>
+</html>
